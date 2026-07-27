@@ -6,7 +6,7 @@
 }
 
 body {
-  background: linear-gradient(135deg, #dbe1c9, #dbe1c9);
+  background:  #7bc2e8;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -48,7 +48,7 @@ input:focus {
 
 button {
   padding: 12px 18px;
-  background: #cfcc18;
+  background: #1864cf;
   color: white;
   border: none;
   border-radius: 8px;
@@ -57,7 +57,7 @@ button {
 }
 
 button:hover {
-  background: #e2d433;
+  background: #2f86ff;
 }
 
 .card {
